@@ -1,0 +1,11 @@
+# Derlenmiş çalıştırılabilirler
+*.exe
+*.out
+*.o
+
+# Veritabanı / kullanıcı verileri
+musteri.db
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
